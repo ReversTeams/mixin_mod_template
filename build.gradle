@@ -83,11 +83,6 @@ dependencies {
     compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:15.20.0.106")
     compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:15.20.0.106")
     runtimeOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge:15.20.0.106")
-
-    implementation fg.deobf("curse.maven:asr-334976:4595419")
-
-    // create mod for the deployer (fake player hand that causes crash for test)
-    runtimeOnly fg.deobf("curse.maven:create-328085:7178761")
 }
 
 processResources {
