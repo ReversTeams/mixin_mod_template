@@ -1,8 +1,8 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "net.reversteam.mixin_mod_template.mixin",
-  "refmap": "mixin_mod_template.refmap.json",
+  "package": "net.reversteam.${mod_id}.mixin",
+  "refmap": "${mod_id}.refmap.json",
   "mixins": [],
   "client": [],
   "server": [],

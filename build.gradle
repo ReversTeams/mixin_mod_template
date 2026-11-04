@@ -7,7 +7,7 @@ plugins {
 }
 
 base {
-    archivesName = mod_id
+    archivesName = "${mod_id}-${mod_version}"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(java_version_number.toInteger())
@@ -94,7 +94,8 @@ processResources {
 
     filesMatching([
         "META-INF/*mods.toml",
-        "pack.mcmeta"
+        "pack.mcmeta",
+        "${mod_id}.mixins.json"
     ]) {
         expand props
     }
