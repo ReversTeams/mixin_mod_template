@@ -1,4 +1,4 @@
-modLoader = "lowcodefml"
+modLoader="javafml"
 loaderVersion = "${neoforge_version_range}"
 #issueTrackerURL = ""
 license = "${mod_license}"
